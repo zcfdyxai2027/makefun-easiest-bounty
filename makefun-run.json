@@ -1,0 +1,8 @@
+{
+  "competition": "u-pad1221-the-easiest-bounty-in-the-world-e131fe1b",
+  "repository": "https://github.com/zcfdyxai2027/makefun-easiest-bounty",
+  "entrypoint": "main.py",
+  "artifacts": {
+    "entrypoint": "main.py"
+  }
+}

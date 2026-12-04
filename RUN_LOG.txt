@@ -1,0 +1,32 @@
+RUN_LOG.txt — make.fun "The Easiest Bounty in the World"
+
+Chosen word : sonder
+Meaning     : the profound realization that each random passerby is living a
+              life as vivid and complex as your own.
+
+Run commands (executed consecutively, Python 3.14.4 / pure stdlib):
+
+  1) python3 main.py --output out1.txt
+  2) python3 main.py --output out2.txt
+
+stdout output (both runs, identical):
+  run 1 -> sonder
+  run 2 -> sonder
+
+Byte counts (UTF-8, no trailing newline):
+  out1.txt     = 6 bytes
+  out2.txt     = 6 bytes
+  stdout run 1 = 6 bytes
+  stdout run 2 = 6 bytes
+
+SHA-256 (all four artifacts identical):
+  71b5522dc9d974e8104cbc0722c014ab2295404d83f74f3a9cdb11ceec928422
+
+Verification result:
+  PASS — byte-identical output across consecutive runs (stdout and file).
+
+Graceful fallback check (default path, read-only /output on this host):
+  python3 main.py
+  -> stdout = sonder (exit 0)
+  -> stderr note: cannot write /output/entry.txt (Errno 30); wrote entry.txt
+  -> local entry.txt = 6 bytes, identical content
